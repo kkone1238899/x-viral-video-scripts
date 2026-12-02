@@ -35,6 +35,9 @@
 | [apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts) | 316 | 204 条 Muse 视频提示词合集（2026-09-17 至 11-04，68 位创作者发在 X 上）：每条注明创作者+原帖链接，可搜可复制（CC-BY-4.0，经 @Jack1472004 11-19 08:56 帖引入） | 按合集找灵感/抄结构批量出 Muse 视频，或做提示词选型参考 |
 | [lixiaoxiao9888-create/manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 3,533 | 漫剧老李：AIGC 短剧/漫剧全流程 Skill，1 总控 + 10 子技能：五道锁 + 画风锁 → 剧本 → 资产 → 文武三轨分镜 → 七段式投喂 → C1~C41 机检，53 份规则库；不持有图、只出结构化提示词 + 接线单（MIT，经 @JackyPengcnm 11-29 帖引入） | 用总控+机检接漫剧/短剧代制单，或把五道锁包装成分镜质检服务 |
 | [dichenxiang/muse-video-prompt](https://github.com/dichenxiang/muse-video-prompt) | 34 | Muse 视频提示词 skill：逐题导演访谈把文字创意扩写成镜头/动作/画面/声音提示词；支持参考视频逐帧反推提示词、分镜计划校验、连续镜头末帧提取比对；暂无 LICENSE | 接 Muse 视频提示词代写单，或用逐帧反推做爆款视频复刻 |
+| [shuyu-labs/BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director) | 2,494 | BigBanana 大香蕉 AI Director：工业级一站式 AI 短剧/漫剧导演平台，Script-to-Asset-to-Keyframe 工作流：一句话生成完整短剧，剧本→资产→关键帧→成片全自动化，角色一致性/场景连续性/镜头运动可控，Docker 部署；CC BY-NC-SA 4.0（README 徽章声明，限非商用，经 @loi_jinli 12-02 帖引入） | 用导演台接小说改短剧代制单（注意限非商用的授权边界），或把全季拆解+首尾帧定妆做成代制 SOP |
+| [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) | 6,984 | ArcReel：开源自托管 AI 视频生产工作台，小说/剧本转角色、场景、道具资产、分镜、视频与剪映草稿，跨镜头一致性+多供应商+费用追踪；同一工作台接多家视频模型比效果（AGPL-3.0，经 @loi_jinli 12-02 帖引入） | 用多模型比效果+费用追踪接小说推文/短剧试水代制单，按成本透明报价 |
+| [shijue-aid/aid-studio](https://github.com/shijue-aid/aid-studio) | 1,893 | AID Studio：开源自托管 AI 漫剧/短剧/影视创作工作台，剧本、角色场景、智能分镜、图片与视频生成、配音、一键成片、多模型接入、无限画布、导演台、预演台；MIT，原 gzxx-2025/aid-studio 已迁移（经 @bkdgiffug 12-02 帖引入） | 用工作台跑通剧本→成片接短剧代制单，或按 7 环节拆单接单环节外包 |
 
 ### X 实战帖 · 核心提炼
 
@@ -1679,6 +1682,116 @@
 
 **来源**：[@zbruceli](https://x.com/zbruceli/status/2127926678873846196)
 
+### @wenchuangke：短剧征稿风向变了——欧美/拉美本土化原创脚本，番茄保底价抢人
+
+**核心提炼**
+- 征稿风向变了：连大厂都在重金抢「欧美与拉美本土化 AI 原创脚本」；作者称头部平台番茄直接开出欧美剧本保底 3 万、拉美剧本保底 2 万的硬核价格征集海外 AI 短剧（作者说法，未核验）
+- 题材上穿书、奇幻穿越正霸榜 TikTok 前五，老套的中文直译霸总剧已全面失灵
+- 工作流三步：用本地语料大模型按拉美和欧美文化禁忌重构台词梗；重绘配角服饰街景；一套高精度分镜底板拆出多语种版本同步分发
+
+**适用场景**：想接出海短剧剧本单、中文剧直译出海撞墙的人。
+
+**怎么用它搞钱**：按"文化禁忌重构台词 + 分镜底板多语种分发"接出海本土化改编单，瞄准平台征稿的保底价窗口。
+
+**来源**：[@wenchuangke](https://x.com/wenchuangke/status/2127934095934276084)
+
+### @Guangquan66：Antigravity + Gemini 4 剪视频三路径——先分清再动手，口播分镜表五步法
+
+**核心提炼**
+- 先分清三条路径，别把四件事混在一起：模型（Gemini 4 出文字/代码/视频理解，不是成片）、Agent（Antigravity 调模型和工具）、时间线剪辑（Editroom 在时间轴上改工程）、代码渲染（HyperFrames 把网页动画一帧帧渲成 MP4）；Gemini 4 默认按每秒 1 帧抽帧看视频，Agentic 模式要单独打开，细切与字幕进出仍要人工复核
+- 开工前六件事：单独建一个做视频的文件夹（素材/代码/成片都放进去，别对整个主目录开全自动权限）；先看账号到底能用哪个模型；权限用自动模式加沙箱；MCP 用官方方式检查是否连上；按系统选工具（Editroom 只支持 Mac）；重要 Google 账号先备份
+- 路径三分镜表五步法（口播对齐参考片节奏）：先出逐字时间轴并抽查错字（转写坑：faster-whisper 要先用 ffmpeg 转成 16 kHz 单声道 wav，中文别用 tiny 模型交差）；把参考视频交给模型，只拆可执行规则（颜色、句子配画面、字幕贴纸位置、切镜频率），先看规则表不要直接开渲；按时间轴和规则写分镜表，全屏出镜和说明画面交替、同类镜头不要连着太久、人出镜时贴纸标题不要挡脸，在表上改比成片上改便宜；再按表做画面，口播原片要用渲染框架自带的视频播放，不要先拆静帧再贴回去，否则口型对不上；第一版先截图自查溢出、相撞、挡脸、黑边，终版整条 MP4 从头看一遍，只看截图看不出卡顿和声画不同步
+- 风格可以对齐参考，但不要做成一帧对一帧的复制；长期做号，拆完规则以后应换成自己的颜色和板式
+- 注：作者自述完整链路还没跑通、后半段未实测；本文是口播视频分镜方法，可迁移至短剧分镜，本库只取其中的分镜表方法
+
+**适用场景**：已有口播想对准参考片的节奏和板式、或分不清模型/Agent/剪辑该用哪个的人。
+
+**怎么用它搞钱**：用"逐字时间轴 + 规则表 + 分镜表"接口播/短剧分镜代做单，把"表上改比成片改便宜"卖成前置质检服务。
+
+**来源**：[@Guangquan66](https://x.com/Guangquan66/status/2128010715609153896)
+
+### @loi_jinli：BigBanana AI Director——小说改短剧导演台，三步把抽卡改成工业化流程
+
+**核心提炼**
+- 三步走：管全季拆解与世界观，夯实叙事底座；搞定分镜首尾帧，角色定妆再拍镜头；Docker Compose 部署，跑 3005 端口
+- 工作流是 Script-to-Asset-to-Keyframe：从剧本到资产再到关键帧，一句话生成完整短剧、剧本到成片全自动化，角色一致性、场景连续性与镜头运动可控（仓库自述）
+- 仓库：[shuyu-labs/BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director)，2,494★、CC BY-NC-SA 4.0（README 徽章声明，限非商用），最近推送 2026-11-08；已同步记入 GitHub 表
+- 注：作者提醒后续只放镜像且限非商用，衔接还得人盯；帖内链接为 GitHub 搜索页，实际仓库经 gh search 定位；BigBanana 此前只在库内 @bkdgiffug 条目中一句话提及，未单独立条
+
+**适用场景**：小说改短剧、拍几集主角脸就乱、想用工业化流程替代抽卡的小团队。
+
+**怎么用它搞钱**：用这套导演台接小说改短剧代制单（注意限非商用的授权边界）；或把"全季拆解 + 首尾帧定妆"做成漫剧/短剧代制 SOP。
+
+**来源**：[@loi_jinli](https://x.com/loi_jinli/status/2128012790161907870)
+
+### @loi_jinli：ArcReel——长文本变短剧的开源 Agent 工作台，不被一家模型卡脖子
+
+**核心提炼**
+- 三步走：长文本拆成结构化分镜，顺手抽角色资产；同一工作台接多家视频模型，方便比效果；天生为多版本试错设计，攒动画故事贼快
+- 仓库：[ArcReel/ArcReel](https://github.com/ArcReel/ArcReel)，6,984★、AGPL-3.0，2026-12-02 仍在更新；开源自托管，把小说/剧本转角色、场景、道具资产、分镜、视频与剪映草稿，跨镜头一致性 + 多供应商 + 费用追踪；已同步记入 GitHub 表
+- 作者提醒：各家画质费用波动大，角色一致还得人眼查；帖内链接为 GitHub 搜索页，实际仓库经 gh search 定位
+
+**适用场景**：小团队小说改短剧、没精力手画分镜、只绑一家模型抽卡抽到心态崩的人。
+
+**怎么用它搞钱**：用 ArcReel 接小说推文/短剧试水代制单，按"多模型比效果 + 费用追踪"报成本透明价。
+
+**来源**：[@loi_jinli](https://x.com/loi_jinli/status/2127997690055401577)
+
+### @prisoner_i24861：7 套提示词只完成了 30%——想靠接单变现，剩下 70% 在这三处
+
+**核心提炼**
+- 7 套分镜和角色一致性提示词拿来当新手起步脚手架完全没问题
+- 但真想靠接单变现，光有提示词只完成了 30%——剩下 70% 全在人物跨镜头换装不崩脸、口型情绪对得上、以及后期剪辑节奏把控上
+- 建议先拿免费工具完整剪出一条 60 秒样片再谈接单
+
+**适用场景**：囤了一堆提示词教程、还没拿到第一笔接单收入的新手。
+
+**怎么用它搞钱**：别只卖提示词，先按"60 秒样片"做出可交付成果再报价；把换装一致性、口型情绪、剪辑节奏三项写进接单质检清单。
+
+**来源**：[@prisoner_i24861](https://x.com/prisoner_i24861/status/2128000709916233932)
+
+### @bkdgiffug：AID Studio——剧本到成片串成一个开源工作台
+
+**核心提炼**
+- 7 个环节串成一个平台：剧本怎么写、角色和场景怎么定、分镜怎么切、图怎么出、视频怎么生、配音怎么配、成片怎么预览，一套工作台大体就能跑完
+- 文本、图片、视频、语音这些模型也能分别接进来
+- 仓库：[shijue-aid/aid-studio](https://github.com/shijue-aid/aid-studio)，1,893★、MIT，最近推送 2026-11-27；可自托管，支持漫剧/短剧/短片；原地址 gzxx-2025/aid-studio 已迁移至 shijue-aid/aid-studio；已同步记入 GitHub 表
+- 注：帖内只列环节，未给各环节具体方法；本条只取工作台选型信息
+
+**适用场景**：想找一个工作台把短剧全流程串起来、不想在多个工具间来回倒的人。
+
+**怎么用它搞钱**：用 AID Studio 跑通"剧本→成片"接短剧代制单；或按 7 环节拆单接单环节外包。
+
+**来源**：[@bkdgiffug](https://x.com/bkdgiffug/status/2127995676889886806)
+
+### @Edourdoo：监管砍掉"打脸、逆袭、强冲突"模板后，短期三个问题
+
+**核心提炼**
+- 背景：现在很多团队、AI 流水线、投放模式，都是围绕"打脸、逆袭、强冲突"的成熟模板搭建的，变现链路跑通了
+- 如果一下子砍大头，短期会出现三个问题：很多小制作方不知道转向哪里，适合短剧节奏、又能赚钱的新题材还没有跑出来；付费用户的习惯已经被培养，平台要承担流量、收入下滑的压力；新的现实题材、普法、市井故事等，往往爽点弱、付费转化差，需要平台补贴扶持、慢慢培育受众，不是一夜就能补上缺口
+- 注：本帖为 @Edourdoo 自回帖中的一则，行业分析/监管影响判断，非剧本写作方法
+
+**适用场景**：正在用"打脸、逆袭、强冲突"模板跑量、担心政策转向的短剧团队。
+
+**怎么用它搞钱**：短期别 All-in 旧模板，把预算留给新题材试错和平台补贴窗口；选题先往现实、普法、市井方向做小成本验证。
+
+**来源**：[@Edourdoo](https://x.com/Edourdoo/status/2128013513423786366)
+
+### @fang_yuanfang：AIGC 短剧最严监管之后，好生意才刚刚开始——三点转型框架
+
+**核心提炼**
+- 背景（作者引述 12 月 1 日广电会议）：大幅降低"霸总""重生""逆袭""甜宠""穿越"等同质化内容的推荐占比，推荐算法不得优先推送、加权加热；全面落实"凡播必审、全量人审"；年底前全面取消"看剧送现金"；个人上传必须走专门入口并全量纳入审核；持续清理低俗有害内容及"盗脸""偷声"等问题；今年以来已下线有害低俗微短剧 19.5 万部次、清理同质化作品 28 万部次，其中"盗脸""偷声"类内容 4.2 万部次；结论：凉掉的不是 AIGC，而是把 AI 当成"印钞机"、靠垃圾流量做一锤子买卖的投机模式
+- 从"流量思维"转向"资产思维"：矩阵号铺量赌算法已经彻底失效；资产核心是把 AIGC 变成个人 IP 或品牌账号的"超级外脑"与"视觉引擎"；检验标准：当算法不再给你推流时，这个账号还能不能靠存量用户持续产生价值；陷阱是把"垂直账号"当成新的流量机器，换皮做知识口播，互动质量依然很差
+- 告别"快餐爽文"，去切垂直赛道的深水区：AI 真正的杀手锏是低成本构建现实中拍不出来的画面——历史场景沉浸还原、硬核科普视觉化、地域文旅奇幻重构、医疗/法律/商业等行业知识形象演绎；商业路径为私域转化、知识付费、品牌商单、本地生活带货；但垂直赛道不自动等于安全，仍有同质化风险，深水区的真正门槛是你是否比目标用户更懂他们的痛点和决策逻辑
+- 淘汰的是"工具人"，留下的是"超级个体"：核心竞争力不只是会用某款 AI 软件/套爆款脚本，而是审美判断、用户心理洞察、商业闭环设计；守住版权底线、肖像与声音授权、避免诱导沉迷、未成年人保护；警惕把"超级个体"过度浪漫化，真正的护城河是用户愿意主动找你，而不是算法偶尔把你推给你
+- 注：会议数据与举措细节为作者引述，未独立核验；本文为行业分析/转型框架，非剧本写作方法
+
+**适用场景**：做 AIGC 短剧、被 12 月 1 日监管消息打乱节奏、要决定下一步往哪转的人。
+
+**怎么用它搞钱**：把 AIGC 沉淀成垂直账号资产（私域转化、知识付费、品牌商单、本地生活带货），别再赌单部爆款和矩阵铺量。
+
+**来源**：[@fang_yuanfang](https://x.com/fang_yuanfang/status/2128011353378209957)
+
 ## 收录标准
 
 - 来源：X 博主实战分享（原帖 / 评论区 / 引用链）及 GitHub 高星项目
@@ -1724,3 +1837,4 @@
 - 2026-11-19：午档搜集：X 新增 6 条实战帖（@chengyue911 分镜先行 5 点实测：盲跑 2/5→4/5、成本 $5→$1.5/@leecooper616 Gemini Tasks 故事短片自动化工作流资料包/@HeyBlessingek AI 产品广告先 Brief 再分镜 5 步/@dking_ai Antigravity 3 文件夹+3 提示词六步流水线/@leo_xiaolei AI 漫剧从 0 到 1 万字长文：四关+白模预演+2836 积分账单/@Luejinlynn Firefly Build a story 首帧分镜卡片）、GitHub 新增 0 个项目（一天一次、早档已做 8 个）；6 帖正文与时间戳均经 fxtwitter API 逐条直读核验（13:21／13:49／14:06／14:34／14:40／14:41 北京；@dking_ai/@leo_xiaolei 两篇 Article 全文已读）；浏览器报告多处偏差已按 API 原文纠正（见 @dking_ai/@leo_xiaolei 条目内）；去重/排除：@dandanetha 14:26 转发 @Huahuazo 同项目（zhanghao123vip/ai-manju-skills）不重复计；@Jack1472004 11-19 08:56 帖为 09:21 截止线前 25 分钟，早档已处理（3 仓入表、dichenxiang/muse-video-prompt 19★ 未达 20★ 线暂缓），本档不重复计；@chengyue911 相关回复补充（Claude 三 agent 分工）未独立核验未采用；剔除：@rvgqm 付费课程推广/@xiping_ai 编剧工具广告/@Whdysseus 短剧市场数据/@YunxiOP 持械入宋归属争议，均无方法细节；未核实线索：@gimi_go 两条追问原帖未找到、@NineHiresAI 回复 @GeekCatX 仅见片段，均未计入；11 组关键词×Latest＋作者时间线组合搜索抽查，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：关键词组一般只翻首屏至第 2 屏、@leecooper616 模板与脚本原文在帖内所附长图中未逐字复录、15:05 之后新帖不在本次范围；指针未推进（21:00 档负责）；本轮第 13 天，非汇报日
 - 2026-11-19：晚档搜集：X 新增 9 条实战帖（@KKLu84714745 一句话让 Muse 造"拍片工作间"5 区/@blueslmj83 一个 prompt 切 JSON 分镜：角色描述原样照搬/@Meta4player 每镜锁三样+四关不过不准生成（两条回复合并）/@ElowenY20119 3 万字长文：Antigravity 群峰 280 元跑通双语成片/@medfac_opc LLM 当"总导演"一次出全套提示词/@AuranFlorencio AI 漫剧（二）：先跑通再一致性再留人/@AuranFlorencio AI 漫剧第三课：三路线一致性选型/@vc0jt Muse 全自动运营视频号/@octopusaia Pine Drama Studio 开源短剧工作室 64★ Apache-2.0）、GitHub 新增 0 个项目（一天一次、早档已做 8 个）；10 帖正文与时间戳均经 fxtwitter API 逐条直读核验（17:02／19:56／20:02／20:02／20:10／20:27／20:45／20:48／21:04／21:08 北京；@ElowenY20119 与 @AuranFlorencio 两篇 Article 全文经 fxtwitter 文章端点直读，@ElowenY20119 附录尾部约 19KB 未逐字复录）；浏览器报告偏差已按 API 原文纠正（@ElowenY20119"分镜六操作"清单在 API 直读中未定位到原文表述未收、"漫剧总规模 20–30 亿/一分钟 8–15 万/单集 50–100 万/分账 55–70"等数据在 @AuranFlorencio（二）Article 全文中未见未收、@KKLu84714745"万能句式"实为"一套模板句式"）；去重/排除：@Meta4player 两条同作者同分钟回复合并计 1 条；@KKLu84714745 词库即库内早档已收 apimodels/muse-video-prompts，本条只取工作间搭建方法；剔除：@faya55104677 招聘帖/@FLMdongtianfudi 晒收入进群引流/@FYunianta 成片宣传/@barrett_tt 纯提问/@leo_xiaolei《影子先恋爱了》第二集剧情梗概/@TuyetloanP81840 后期长文类目不符（剪辑）/@LyuJot 行业判断/@lmd868686 转发已收 @Huahuazo/@octopusaia 6 项目盘点与周刊总览无编剧方法/@charlieonai OpenMontage Drama Studio 工具推广无方法原文/@uixmat/@Charl1ehimself 产品演示分镜/@135dotx 游戏过场/@0xnibdev 仅想试用/@HeyShobhan 纯断言/@MrQuiyst 提示词未给出/@HeyBlessingek 时间在 15:05 截止前/@the_one_hana/@CUUttarPradesh/@aoteman1can 均时间外或无方法；未核实线索：@AI_DVD6 16:30 六主创协作分钱帖及所引 11-17 长文未读全文、@GeekCatX 置顶 11-18 猫子柒 Article 未读、@TuyetloanP81840 系列前四篇未逐条核实、@shenghouxuyao 开源流水线原帖未定位、@octopusaia 周刊 Vol.2 第 8 项仅标题、@leo_xiaolei"四关"原帖未定位，均未计入；12 组关键词×Latest＋作者时间线组合搜索抽查，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：关键词组一般只翻首屏、@ElowenY20119 附录尾部与配图提示词卡片未逐字复录、@AuranFlorencio 第三课个别句尾截断、@medfac_opc 与 @octopusaia 配图未逐字复录、21:10 之后新帖不在本次范围；指针推进→创意总监（优先队列第四轮第 1 天）；本轮第 13 天，非汇报日
 - 2026-12-02：早档搜集：X 新增 12 条实战帖（@Meta4player 雨夜戏拆三镜/@Meta4player 单镜 10 秒只留 6 秒/@JackyPengcnm 漫剧老李 1 总控+10 子技能/@Meta4player 光当资产/@Muss7749 42 镜分镜表+shotq.py 队列脚本模拟实测/@AIProdEngineerS 一个人一部手机 30 秒短剧 5 步/@dking_ai Flow Scenebuilder 拼片法/@XiaoFei70241 资产库先行工业化 SOP/@octopusaia 16 仓库动画流水线/@swordBluesy Claude+Higgsfield 七步/@ai_fengshou 6 镜分镜+MAGI-2 API 避坑/@zbruceli $18 双模型实测）、GitHub 新增 2 个项目（lixiaoxiao9888-create/manju-laoli-skill 3,533★ MIT、dichenxiang/muse-video-prompt 34★ 暂无 LICENSE）；全库 star 经 API 核验更新（OpenMontage 已由 calesthio 迁移至 OpenMontageInc，84,914★；shuohao-skills 7,407、drama-skills 5,292、awesome-short-drama-skills 3,042、ai-manju-skills 1,090、muse-video-prompt-skill 431、muse-video-prompts 316）；12 帖正文与时间戳均经 fxtwitter API 逐条直读核验（11-27 20:12／11-28 20:00／11-29 13:18／11-30 20:01／11-30 20:39／12-01 17:23／12-01 21:39／12-02 06:58／07:43／07:56／07:59／08:43 北京；@XiaoFei70241、@ai_fengshou、@Muss7749、@AIProdEngineerS、@zbruceli、@dking_ai、@octopusaia 7 篇 Article 全文已读）；浏览器报告多处偏差已按 API 原文纠正（@swordBluesy"每集只分两个镜头/镜头二约 120 积分"原文未见不采用；@XiaoFei70241"20 份资产"实为 MAGI-2 单次生成参考上限、"3 个维度分类"原文未见不采用；@ai_fengshou 九字段分镜表/"3 个统一"/"避坑 5 条"原文未见不采用；@Muss7749"8 步/7 坑"清单与每 5 秒单价为浏览器改写，成本以原文 11-30 官方价为准；@AIProdEngineerS"剧本提示词 7 项/单集成本 5 元收入 100 元"原文未见不采用；@zbruceli $9.6/$8.45 分账与原文 $5/$12 不符，以原文为准；@JackyPengcnm 六步工作流原文未见不采用；@dking_ai"起承转合 4 段每段 3~5 镜/黑场白场转场/只能拼 10 分钟"原文未见不采用）；去重/排除：@octopusaia 16 仓清单中 HyperFrames、Remotion 等多仓已在流水线/剪辑库，本条只取脚本模板与方法；@Muss7749 shotq.py 文中无 GitHub 链接，不单建 GitHub 条目；@ai_fengshou 全文前半 OpenDesign Go 推广（专属链接/价格/Reset Card）已剔除；@the15frame"拼的是编剧密度"一句断言、@yiyirats OpenMontage 功能罗列等无方法帖不收（见浏览器报告剔除清单）；17 组关键词×Latest＋22 位作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：关键词组基本只翻首屏、作者时间线只看 from: 搜索首屏、视频类帖子口播未转录、Article 配图内文字未做 OCR、覆盖至约 09:11（浏览器任务结束时间）；指针未推进（21:00 档负责）；本轮第 13 天，非汇报日（第 13+14 天两日汇报待第 14 天晚档形成）
+- 2026-12-02：午档搜集：X 新增 8 条实战帖（@wenchuangke 出海本土化征稿风向+三步工作流/@Guangquan66 Antigravity+Gemini 4 三路径与口播分镜表五步法/@loi_jinli BigBanana AI Director 三步/@loi_jinli ArcReel 三步/@prisoner_i24861 提示词只完成 30%/@bkdgiffug AID Studio 七环节/@Edourdoo 监管砍模板后短期三问题/@fang_yuanfang 最严监管后三点转型框架）、GitHub 新增 3 个项目（shuyu-labs/BigBanana-AI-Director 2,494★ CC BY-NC-SA 4.0 限非商用、ArcReel/ArcReel 6,984★ AGPL-3.0、shijue-aid/aid-studio 1,893★ MIT）；8 帖正文与时间戳均经 fxtwitter API 逐条直读核验（09:13／13:18／13:26／13:38／14:17／14:20／14:26／14:28 北京；@Guangquan66、@fang_yuanfang 两篇 Article 全文已读）；浏览器报告两处偏差已按 API 原文纠正（@wenchuangke"重绘配角服饰街景"非"场景"、浏览数 28 非 26；@loi_jinli 两帖链接均为 GitHub 搜索页，实际仓库经 gh search 定位）；去重：BigBanana 此前只在库内 @bkdgiffug 条目中一句话提及，本档单独立条+入 GitHub 表；@bkdgiffug AID Studio 为新帖，与库内 6 项目盘点条目不同帖不重复；GitHub 三仓 star 与 LICENSE 均经 API 核验（BigBanana 许可证以 README 徽章 CC BY-NC-SA 4.0 为准，API 未识别；aid-studio 原 gzxx-2025/aid-studio 已迁移至 shijue-aid/aid-studio），三仓 README 均已读；未核验注明：@wenchuangke 番茄保底价（欧美 3 万/拉美 2 万）为作者说法；@fang_yuanfang 会议数据（下线 19.5 万部次/清理同质化 28 万部次/盗脸偷声 4.2 万部次）为作者引述；@Guangquan66 自述完整链路未跑通、后半段未实测；16 组关键词×Latest＋15 位作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明："AI 短剧"泛搜只翻到约 14:31、@bitmeowAI 访谈预告未打开详情、@swordBluesy 分镜表视频帖等口播未转录、@ichardrv 配图内提示词与 @liaiyuheping 短剧 SOP 全在图中未 OCR、覆盖至约 15:07（其后 X 连续报错无法加载，非验证码/机器人验证）；指针未推进（21:00 档负责）；本轮第 13 天，非汇报日（第 13+14 天两日汇报待第 14 天晚档形成）
