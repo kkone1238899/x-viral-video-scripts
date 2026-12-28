@@ -2552,6 +2552,56 @@
 
 **来源**：[@du_zt523523523](https://x.com/du_zt523523523/status/2137434138718122150)
 
+### @heiwwwwww：可灵 4.5 三部荒诞喜剧复盘——动作公式、荒诞公式与七段提示词模板（Article 全文）
+
+**核心提炼**
+- 打戏写不好不是模型不行，是动作没因果：公式「出招＋接触＋受力＋重心变化＋身体反馈＋下一招」，上一招的结束位置就是下一招的起始位置；别写「激烈打斗、拳拳到肉」，要写谁迈哪只脚、掌推向哪、对方怎么卸力、惯性把人带到哪
+- 打斗中间塞无意义小动作（整理衣服、扶正眼镜、装作没受伤）比多打十几秒好笑；摄影机保持稳定双人中景 5–8 秒不切机位，禁止用晃动和快剪掩盖动作；分段生成时提取上一段切黑前最后一帧当下一段首帧，延续站位/服装/光线
+- 荒诞故事创意公式：「现实痛点＋荒谬解决方案＋全社会认真执行＋不断升级＋结尾反转」——找到一件不合理的事，假设全社会都认为它合理，沿逻辑推演（公交站→学校→面试→体育赛事→新闻播报），世界观成立剧情自己长；越荒诞的世界，里面的人越要认真生活，角色自己觉得好笑观众就笑不出来
+- 超现实也要守物理：公式「正常状态＋异常征兆＋变化过程＋物理结果＋人物反应＋喜剧停顿」；决定可信度的是小细节（鱼身湿润、鱼尾扇来眼镜会歪、水珠溅键盘），不可能的事拥有一系列合理后果，观众才接受
+- 通用提示词七段模板：「场景＋角色＋动作＋结果＋反应＋镜头＋限制」——场景美术/角色初始状态/动作时间顺序（谁先动、哪个部位、向哪、速度、接触什么）/物理结果/人物反应/摄影机节奏/限制条件（身份服装一致、空间连续、无无意义切镜、物体不凭空出现）；七段里最看重物理结果和人物反应两段
+- 流程六步：一句话讲不有趣就改创意→与 GPT 推演剧本（动机/递进/笑点/对白/反转，反复推翻）→首帧定美术且首帧选在关键动作发生之前（给模型留动作空间）→分段生成每段一个剧情任务→尾帧续拍→剪辑调停顿（喜剧提前/延后半秒效果全变）
+- 避坑清单：不要所有镜头都在动、不要为秀模型加无关特效、不要一镜塞过多动作、不要人人夸张表情、不要舍不得剪漂亮镜头、不要指望精确时间轴被逐秒执行；生成前先想清观众为什么看下一秒
+
+**适用场景**：用可灵等视频模型做喜剧/剧情短片、动作总糊成一团、笑点总落不了地的人。
+
+**怎么用它搞钱**：把七段模板＋动作公式做成接单 SOP 给商家/博主做剧情广告短片，动作因果和反应停顿就是与「抽卡派」拉开差距的报价依据。
+
+**来源**：[@heiwwwwww](https://x.com/heiwwwwww/status/2137526139572961470)（2026-12-28 20:28 北京，Article 全文经 fxtwitter API 直读）
+
+### @zmtlpg：短剧动笔前四关——目标、阻挡、代价、升级空间，过不了就换题材
+
+**核心提炼**
+- 病根先讲清：一部 AI 短剧写到第 20 集才发现没冲突，前面烧的算力全白烧——冲突要在动笔前验，不要写到一半才发现
+- 关一：主角现在就要什么，写成具体目标，不写情绪（「想要钱」可拍，「渴望被理解」不可拍）
+- 关二：谁在挡他，秘密或对手开场就得在场，不要中途才空降反派
+- 关三：输了会丢什么——钱、身份、孩子，观众一眼能看见的代价
+- 关四：每集能不能再翻一次，没有升级空间就换题材，别硬撑集数
+- 借鉴边界：借的是复仇、逆袭这类发动机（结构），不是别人的剧名、角色和桥段
+- 如实说明：帖内技能链接为 skillmd.com 的 Short Drama Writer（by aicontentdrop），未独立核验其内容；作者账号高频批量发同类 Skill 帖，本条只取四关方法本身
+
+**适用场景**：立项写分集大纲前，想用五分钟筛掉「写不长、没冲突」题材的短剧/漫剧作者。
+
+**怎么用它搞钱**：接短剧代写单时先用四关给客户选题做立项体检，过不了关的题材当场劝退或换发动机，省下整季返工、也能把体检本身做成收费前置服务。
+
+**来源**：[@zmtlpg](https://x.com/zmtlpg/status/2137529221945901465)（2026-12-28 20:40 北京）
+
+### @zmtlpg：剧情带货先有人再有货——一个选择、产品只在解决问题那刻出现
+
+**核心提炼**
+- 顺序反过来：硬讲卖点没人买，讲一个真人为什么回头，订单才有机会——先有人，再有货
+- 先查真事：给 AI 商品名和真实规格，让它先查品牌、产区、工艺里能讲的真事，故事素材从真实信息里长，不凭空编
+- 故事线只留一个选择：人物为什么犹豫，又为什么改变决定；选择越单一，观众越跟得上
+- 结尾回到人物，产品只在解决问题的那一刻出现，不提前抢戏
+- 合规红线：虚构故事要标注；销量和功效没核实，一个字都别写
+- 如实说明：帖内技能在 laichi333333-png/muse-video-skills 仓（1★、许可证未识别，2026-12-28 API 核验），未达独立收录线，本条只取方法；作者账号背景同上条
+
+**适用场景**：做剧情带货素材、商品一露出观众就划走的商家与代做方。
+
+**怎么用它搞钱**：给商家做剧情带货脚本时按「真事素材＋一个选择＋产品压轴」交付，合规标注一并写进脚本，素材更容易过审、也更容易被问链接。
+
+**来源**：[@zmtlpg](https://x.com/zmtlpg/status/2137529438300741776)（2026-12-28 20:41 北京）
+
 ## 收录标准
 
 - 来源：X 博主实战分享（原帖 / 评论区 / 引用链）及 GitHub 高星项目
@@ -2604,3 +2654,4 @@
 - 2026-12-15：晚档搜集：X 新增 11 条实战帖（@k6qnbd 真花店 80 集故事线日更/@jiewei888 接棒制接口命名验收先定死/@mingtiandaol 国内免费工具分镜硬约束 7 条 Article/@ModengSir 短剧出海本土化重构公式 Article，5 步清单在配图未复录/@RachidSettas 45-60 秒无对白动物动画三角色五段节奏/@double_burger_2 Kling 4.5 长脚本单首帧实测 Article/@daodao166888 萌宠频道四段提示词链/@changchuan888 带货日产 500 条剧本投入 4-8 小时/@ProofOfVibe_HQ 黑白线条情侣漫谎言打脸结构，评论区提示词未逐字核验/@Arvin010717 可拍微剧本三件事+镜内动作链 Article/@CartoonBoss2038 喜剧结尾换机制不换措辞）；21 帖正文与时间戳均经 fxtwitter API 逐条直读核验（12-15 15:11／15:13／15:15／15:28／15:50／16:09／16:29／16:50／17:13／17:15／17:37／17:58／18:27／18:28／20:01／20:06／20:17／20:25／20:30／20:42／21:01 北京，mingtiandaol/ModengSir/double_burger_2/Arvin010717 四篇 Article 全文已读）；去重/排除：@XiamiToZero GPT-code-video-skills 已在拉片库、@Ryan_blake_ai Dreamina Drama Studio 工具推广、@XLiang5699 五块公式过薄且原型已在库内 @EricBlock2100 条目、@paipiange 脸锚分镜属人物构建/提示词类目记信号、@boss_leo_liu 与 @yangplato66 属流水线类目、@Leviwoyun 14 种形式通用盘点、@langbenai 画风提示词属提示词优化类目、@FreeYoung552022 FilmDNA 属导演类目、@wyjs2017 开源工具清单属流水线类目，均不重复计；11 组关键词×Latest，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：21:01 后新帖未系统复查、多数命中帖评论区未逐条展开、部分串帖后段与评论长文截断未逐字展开；指针推进→创意总监（优先队列第六轮第 1 天）；本轮第 13 天，非汇报日
 - 2026-12-28：早档搜集：X 新增 6 条实战帖（@yczr1j 小说改漫剧先剧本化：一集一核心冲突+心理转可见动作+前三秒重做钩子/@maximusgrave AI 剧情广告六拍骨架+抽产品检验+41 秒实拍例全拆 Article，含自家工具 Tenet 推广已注明/@q5l7s 真人 UGC 防脸漂：人脸只从定妆母图出发+ffmpeg 拼表审脸，muse-ugc-skills 212★ MIT 已在剪辑库、本条只取防漂角度/@nebulucia 一句话变动画短片四步：锁角色→锁分镜→一景一条大提示词→旁白占六成，附 8 场景公开案例/@zxcvbnm762981 4 个导演 Skill 分工法：前三个出生产包第四个代码出片/@AI_DVD6 VideoAgents 长篇小说改连续剧：全剧共用道具间+铅笔草图先行+12 个审片节点，15★ GPL-3.0 新项目已注明）、GitHub 新增 7 个项目（zhaihao118/Micro-Drama-Skills 359★ 暂无 LICENSE 最后推送 2026-02-23、zyz254009-crypto/script-to-shootable-storyboard 112★ MIT、aicontentskills/ai-video-storyboard-skill 103★ README 声明 MIT、terese1993-lang/script-ali 79★ 暂无 LICENSE、jxshow/jingju-skills 50★ 暂无 LICENSE、sjh00/minimax-h3-storyboard-prompt-skills 50★ 暂无 LICENSE、buluslan/seedance-video-script 21★ MIT）；全库 35 个老条目 star 经 API 核验更新（OpenMontage 87,695→91,454、shuohao-skills 7,714→8,068、drama-skills 5,784→6,346、awesome-short-drama-skills 3,463→3,769、manju-laoli-skill 3,863→4,222、muse-video-prompts 740→1,307、muse-video-prompt-skill 827→1,153、ArcReel 7,598→7,851、aid-studio 2,061→2,153、ai-manju-skills 1,155→1,212 等，muxia0396/novel-to-ai-short-drama-skill 38→37）；6 帖正文与时间戳均经 fxtwitter API 逐条直读核验（12-27 19:33／20:26／20:42／21:43、12-28 04:34／08:03 北京，maximusgrave Article 全文已读）；浏览器报告多处偏差已按 API 原文纠正（@ggboy16888 实为 Google Flow 8 Skill 清单、agbelemi/raphaelbgr/krishamaze/uniqaiapp 已在人物构建库 12-26 收录跨库去重不重复计，浏览器所列另一套 8 仓清单与原文不符作废；@yczr1j 实为剧本化五要点、非浏览器所称五步流程；@nebulucia 实为锁角色/锁分镜/大提示词/旁白六成四步；@q5l7s 仓库为 Frio99/muse-ugc-skills 且作者只跑通审片脚本）；去重/排除：@iyuanmao 转述 @XinWEN2001 45 秒动画已在人物构建库 12-26 晚档收录、@Smartpigai Cat Story Director 已在流水线库 12-25 晚档收录、@boooogifq 121 Skill 选装表本体 awesome-short-drama-skills 已在库内表格、@DramaInsider_ 255 个 muse skill 通用清单非编剧类目且多仓已在各库，均不重复计；GitHub 文档关键词 drama script skill/screenwriting prompt 命中均 <20★、storyboard generator 头部为已入库仓，补充 short drama skill/screenwriting skill/storyboard skill/漫剧 skill/分镜 skill/剧本 skill/drama skills/storyboard prompt 等关键词命中新仓；不收/记信号：zhurui0523/XiaoLuo-AI-Drama-Skill 552★ README 为空壳、shiz81463/your-best-AIGC-end-to-end-Director 273★ 属流水线/导演类目且暂无 LICENSE、seesee75-commits/ComfyUI-MiniMaxH3-Director 379★ 属导演台类目、MBreakduGA/ai-short-drama-agent-company 46★ 为 Matrix 模板包且播放数字未核验、Coconah/AI-Short-Drama-Agent-Skill 24★ 与 H4pplness/storyboard-skill 60★ 推送停在 2026-03/05 且方法通用、beatra-ai/ai-storyboard-generator-skill 20★ 未过 >20 线、phileiny/h3-storyboard-skill 与 egguy886/write-screenplay-skill 与 shyman159/seedance-prompts-skill 已在其他库/合集跨库去重；10 组关键词+1 组日期切片×Latest，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：同义变体组（编剧 Agent/故事板提示词/screenwriting skill/script writing prompt/AI 短剧编剧）未单独搜，各组只翻首屏外 2–3 屏，12-15 至 12-24 前段主要靠一组日期切片覆盖可能漏检，评论区仅看已打开帖子首屏回复未系统深挖，覆盖至约 12-28 09:00；指针未推进（21:00 档负责）；本轮第 13 天，非汇报日
 - 2026-12-28：午档搜集：X 新增 9 条实战帖（@noctrl_command 剧本审稿三选一淘汰题/@Jerry8erur+@xuliang198241 Stickman Video Director 双引擎合并一条，doorlessai/stickman-video-director 14,948★ MIT/@Alicant0x OpenTV 200+ 模板 remix 与默认节奏局限，nexu-io/opentv 2,728★ Apache-2.0/@longyuange887 分镜提示词否定词坑：模型对「不」免疫对名词敏感/@Jason4kdl 编剧场记质检拆 Skill+三栏场记清单两条评论合并/@KOF97AI Universal Video Skills 12 技能跨模型适配器，svenkatreddy/universal-video-skills 38★ MIT/@JonSunx4rf OpenDirector 可编辑项目五步，ThinkFlowLab/OpenDirector 1,323★ Apache-2.0/@weny2024 漫剧老李 V9 先拦错再开机：5 个立项问题+9 条烧钱红线，仓库本库表格已有、作者未亲测/@du_zt523523523 AI 剧情带货脚本三土法：冲突拎到第 1 秒+商品当道具+台词改两遍口语）、GitHub 新增 0 个项目（一天一次、早档已做 7 个；本档新仓 star 与 LICENSE 经 API 核验后写进对应 X 条目）；19 帖正文与时间戳均经 fxtwitter API 逐条直读核验（09:04／09:20／09:32／10:10／10:18／10:23／10:44／11:18／11:23／11:42／11:52／12:00／14:09／14:23／14:45／14:54／15:00／15:04 及 13:42 评论，均为北京时间 2026-12-28）；浏览器报告偏差已按 API 原文纠正（@du_zt523523523 第三法实为生活小尴尬写大纲+台词改两遍口语，非浏览器所称每镜一信息点；@KOF97AI 实为 12 技能跨模型适配器链路，非浏览器所称剧本医生先查动机；@weny2024 实为 5 问立项+9 条红线+台词每秒 6 字机检，作者未亲测；@Alicant0x 实为模板 remix+默认节奏局限，无浏览器所称换角色产品测留存；@shihuai1021 实为真人实拍分镜 Skill 介绍、仓库 liangdabiao/seedance-storyboard-generator-realman 本库表格已有）；去重/排除：@k6qnbd 与 @Edmils66 两帖同为 shuohao-skills（本库表格首行）无新增方法、@PeterZhaooo huobao-drama 已在库内 @bkdgiffug 条目且过薄、@EveAi0102 Muse-animated-short-film 与早档 @nebulucia 条目同仓、@esrhengwu ai-science-studio 0★ 且正文为推广记信号、@k6qnbd 热门视频翻拍 27 段属复制爆款类目记信号，另 1 条候选因安全检查未收录；12 组关键词×Latest 无日期翻页均翻过北京时间 09:00 截止点，登录态正常、全程只读无互动、X 站内未遇真人验证（仅一条帖内 t.co 外链出现 Cloudflare 验证页、已关闭未重试，仓库全名后经 API 原文核对）；未查完如实注明：评论区仅打开有潜力帖子详情查看、未逐帖穷尽，引用链仅覆盖搜索结果直接呈现者，覆盖至约 15:04（浏览器任务时点）；指针未推进（21:00 档负责）；本轮第 13 天，非汇报日
+- 2026-12-28：晚档搜集：X 新增 3 条实战帖（@heiwwwwww 可灵 4.5 三部荒诞喜剧复盘 Article：动作公式出招＋接触＋受力＋重心＋反馈＋下一招、荒诞公式现实痛点＋荒谬方案＋全社会认真执行、七段提示词模板场景＋角色＋动作＋结果＋反应＋镜头＋限制/@zmtlpg 短剧动笔前四关：具体目标/阻挡开场在场/可见代价/每集能再翻，帖内 skillmd 技能未独立核验/@zmtlpg 剧情带货先有人再有货：查真事＋只留一个选择＋产品压轴出现，帖内仓 laichi333333-png/muse-video-skills 1★ 许可证未识别未达收录线）、GitHub 新增 0 个项目（一天一次、早档已做 7 个）；6 帖正文与时间戳均经 fxtwitter API 逐条直读核验（20:20／20:28／20:40／20:41／21:00／21:01 北京，heiwwwwww Article 全文已读）；去重/排除：@xuliang198241 21 套题材模板帖即库内表格已有 zhanghao123vip/ai-manju-skills（1,220★ MIT，API 核验）无新增方法、@Huahuazo 8 个 Flow Skill 清单（raphaelbgr/agbelemi/uniqaiapp/krishamaze）已在人物构建库收录且与午档 @Jason4kdl 条目同题、@xaiwind Muse 教程 Article 以注册/邀请码推广为主、编剧部分为通用分场镜头表且台词写法改编自他人实测，均不重复计；12 组关键词×Latest 无日期翻页至北京时间 15:04 窗口外（分镜提示词组未加引号版本噪声大未翻满窗口、改引号精确短语继续，如实注明），登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：评论区仅打开命中帖查看、引用链仅覆盖搜索直接呈现者，覆盖至约 21:06 北京；指针推进→创意总监（优先队列第七轮第 1 天）；本轮第 13 天，非汇报日
